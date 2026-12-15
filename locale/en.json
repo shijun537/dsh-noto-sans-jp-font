@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Noto Sans JP font",
+    "description": "Applies the bundled Noto Sans JP variable font (weights 100–900) to DeepSeek Harness interface, conversation, and brand text. Code, terminal, and math fonts keep their existing stacks. While enabled, it takes precedence over any text font saved in Settings without changing that setting. Disabling the plugin restores the previous text font."
+  }
+}

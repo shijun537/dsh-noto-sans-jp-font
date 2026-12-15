@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fonte Noto Sans JP",
+    "description": "Aplica a fonte variável Noto Sans JP incluída (pesos 100–900) ao texto da interface, das conversas e da marca do DeepSeek Harness. As fontes de código, terminal e matemática mantêm suas pilhas atuais. Enquanto ativo, tem prioridade sobre qualquer fonte de texto salva nas Configurações sem alterar essa configuração. Desativar o plugin restaura a fonte de texto anterior."
+  }
+}

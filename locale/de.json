@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Noto Sans JP-Schriftart",
+    "description": "Wendet die mitgelieferte variable Schriftart Noto Sans JP (Gewichte 100–900) auf Oberflächentext, Unterhaltungstext und Markentext von DeepSeek Harness an. Code-, Terminal- und Mathe-Schriftarten behalten ihre bisherigen Schriftstapel. Solange das Plugin aktiv ist, hat diese Schriftart Vorrang vor jeder in den Einstellungen gespeicherten Textschriftart, ohne diese Einstellung zu ändern. Beim Deaktivieren des Plugins wird die vorherige Textschriftart wiederhergestellt."
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "dsh-noto-sans-jp-font",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Applies the bundled Noto Sans JP variable font to DeepSeek Harness Web UI text.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shijun537/dsh-noto-sans-jp-font.git"
+  },
+  "homepage": "https://shijun537.github.io/dsh-noto-sans-jp-font/",
+  "bugs": {
+    "url": "https://github.com/shijun537/dsh-noto-sans-jp-font/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "cordis",
+    "font",
+    "noto-sans-jp",
+    "typography",
+    "web-ui"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./assets/*": "./lib/assets/*"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "README.ja.md",
+    "LICENSE",
+    "OFL.txt",
+    "CHANGELOG.md",
+    "icon.svg",
+    "docs",
+    "lib/assets"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Police Noto Sans JP",
+    "description": "Applique la police variable Noto Sans JP fournie (graisses 100–900) au texte de l’interface, des conversations et de la marque de DeepSeek Harness. Les polices de code, de terminal et de mathématiques conservent leurs piles actuelles. Tant qu’il est actif, il l’emporte sur toute police de texte enregistrée dans les paramètres sans modifier ce réglage. Désactiver le module rétablit la police de texte précédente."
+  }
+}
